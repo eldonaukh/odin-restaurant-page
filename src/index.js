@@ -1,5 +1,6 @@
 import { aboutContent } from "./about.js";
 import { homeContent } from "./homepage.js";
+import { menuContent } from "./menu.js";
 
 function pageLoad() {
   function resetContent() {
@@ -19,6 +20,12 @@ function pageLoad() {
     if (e.target.id === "about") {
       resetContent();
       aboutContent();
+      return;
+    }
+
+    if (e.target.id === "menu") {
+      resetContent();
+      menuContent();
       return;
     }
   });
